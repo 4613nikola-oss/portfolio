@@ -1,0 +1,486 @@
+{
+ "banka": {
+  "sk": [
+   [
+    "Administrativa",
+    "fakturace a evidence požadavků · reklamace a vratky · pečlivá kontrola údajů · komunikace s klienty a kolegy"
+   ],
+   [
+    "Excel a data",
+    "XLOOKUP, COUNTIFS, SUMIFS · kontingenční tabulky a grafy · filtry, podmíněné formátování · Google Sheets a Forms"
+   ],
+   [
+    "MS Office",
+    "Outlook: pošta, kalendář, pravidla · Word: styly, obsah, sledování změn · Teams a OneDrive"
+   ],
+   [
+    "Další",
+    "Make (automatizace) · Jira · Shoptet, Shopify"
+   ]
+  ],
+  "wk": [
+   [
+    "2015 – 2017",
+    "Prodejce a poradce · New Yorker, Dům porcelánu, Květiny Novák",
+    "Poradenství při výběru, obsluha pokladny a chod prodejny."
+   ],
+   [
+    "2018 – 2021",
+    "Zákaznická podpora a operátor skladu · GadgetHause (e-shop)",
+    "Komunikace se zákazníky e-mailem a po telefonu, reklamace a vratky, fakturace v interním systému, balení a odesílání zboží."
+   ],
+   [
+    "2021",
+    "Vlastní e-shop na Shoptetu · rostliny a doplňky",
+    "Spuštění a vedení e-shopu: sortiment, popisky, marže a ceny, vlastní grafika z Procreate na textil a hrnky."
+   ],
+   [
+    "Současně",
+    "Prodej a péče o zákazníky · maloobchod",
+    "Každodenní práce se zákazníky a jejich dotazy, pokladna a práce v týmu na směny."
+   ]
+  ],
+  "ed": [
+   [
+    "2011 – 2015",
+    "Maturita · SŠUP Vysočina",
+    "Restaurátor kamene: chemie, technologie, dějiny umění, průzkum a práce podle postupu."
+   ],
+   [
+    "2025",
+    "Czechitas · UX workshop",
+    "testování použitelnosti s uživateli"
+   ],
+   [
+    "2025",
+    "Hero program · Ondřej Dušek",
+    "intenzivní škola UX/UI designu a digitálních produktů"
+   ],
+   [
+    "2025",
+    "Skillmea",
+    "UX/UI design (certifikát) · Webrebel 1: HTML, CSS a JavaScript · Microsoft Excel 365 · UX Storytelling"
+   ],
+   [
+    "",
+    "Kurz Procreate",
+    "digitální kresba a ilustrace na iPadu"
+   ],
+   [
+    "2026",
+    "Vibecoding Akademie",
+    "webová aplikace od začátku do konce s AI: Lovable, Claude Code, VS Code, příkazy v terminálu, Git a GitHub"
+   ],
+   [
+    "2026",
+    "Shopify a e-commerce · samostudium",
+    "zakládání produktů, varianty, popisky, nastavení obchodu"
+   ],
+   [
+    "2026",
+    "Testování softwaru · příprava na ISTQB CTFL 4.0",
+    "testovací scénáře, bug report, druhy testů, Jira, Chrome DevTools · zkouška v plánu 2027"
+   ],
+   [
+    "2026",
+    "MS Office pro kancelář",
+    "Outlook, Word, PowerPoint, Teams a OneDrive"
+   ],
+   [
+    "2026",
+    "Excel v praxi · vlastní projekt RDCUK",
+    "XLOOKUP, kontingenční tabulky, COUNTIFS, SUMIFS, FILTER, grafy"
+   ],
+   [
+    "2026",
+    "IT NeŠkola",
+    "projektová výuka IT s mentorem z praxe · přijata po vstupním testu"
+   ]
+  ],
+  "lang": [
+   "Čeština: rodilá mluvčí",
+   "Angličtina: B2 · domluvím se, rozumím a přečtu i delší text"
+  ],
+  "zaj": [
+   [
+    "Tvoření",
+    "Procreate, loga, hudba s AI, textil, 3D tisk"
+   ],
+   [
+    "Vaření",
+    "zdravé recepty, Niky’s Kitchen"
+   ],
+   [
+    "Sport",
+    "běh, badminton, bouldering, turistika"
+   ],
+   [
+    "Další",
+    "psychologie, výstavy, pokojovky"
+   ]
+  ]
+ },
+ "kanc": {
+  "sk": [
+   [
+    "Administrativa",
+    "fakturace a evidence požadavků · reklamace a vratky · pečlivá kontrola údajů · komunikace s klienty a kolegy"
+   ],
+   [
+    "Excel a data",
+    "XLOOKUP, COUNTIFS, SUMIFS · kontingenční tabulky a grafy · filtry, podmíněné formátování · Google Sheets a Forms"
+   ],
+   [
+    "MS Office",
+    "Outlook: pošta, kalendář, pravidla · Word: styly, obsah, sledování změn · Teams a OneDrive"
+   ],
+   [
+    "Další",
+    "Make (automatizace) · Jira · Shoptet, Shopify"
+   ]
+  ],
+  "wk": [
+   [
+    "2015 – 2017",
+    "Prodejce a poradce · New Yorker, Dům porcelánu, Květiny Novák",
+    "Poradenství při výběru, obsluha pokladny a chod prodejny."
+   ],
+   [
+    "2018 – 2021",
+    "Zákaznická podpora a operátor skladu · GadgetHause (e-shop)",
+    "Komunikace se zákazníky e-mailem a po telefonu, reklamace a vratky, fakturace v interním systému, balení a odesílání zboží."
+   ],
+   [
+    "2021",
+    "Vlastní e-shop na Shoptetu · rostliny a doplňky",
+    "Spuštění a vedení e-shopu: sortiment, popisky, marže a ceny, vlastní grafika z Procreate na textil a hrnky."
+   ],
+   [
+    "Současně",
+    "Prodej a péče o zákazníky · maloobchod",
+    "Každodenní práce se zákazníky a jejich dotazy, pokladna a práce v týmu na směny."
+   ]
+  ],
+  "ed": [
+   [
+    "2011 – 2015",
+    "Maturita · SŠUP Vysočina",
+    "Restaurátor kamene: chemie, technologie, dějiny umění, průzkum a práce podle postupu."
+   ],
+   [
+    "2025",
+    "Czechitas · UX workshop",
+    "testování použitelnosti s uživateli"
+   ],
+   [
+    "2025",
+    "Hero program · Ondřej Dušek",
+    "intenzivní škola UX/UI designu a digitálních produktů"
+   ],
+   [
+    "2025",
+    "Skillmea",
+    "UX/UI design (certifikát) · Webrebel 1: HTML, CSS a JavaScript · Microsoft Excel 365 · UX Storytelling"
+   ],
+   [
+    "",
+    "Kurz Procreate",
+    "digitální kresba a ilustrace na iPadu"
+   ],
+   [
+    "2026",
+    "Vibecoding Akademie",
+    "webová aplikace od začátku do konce s AI: Lovable, Claude Code, VS Code, příkazy v terminálu, Git a GitHub"
+   ],
+   [
+    "2026",
+    "Shopify a e-commerce · samostudium",
+    "zakládání produktů, varianty, popisky, nastavení obchodu"
+   ],
+   [
+    "2026",
+    "Testování softwaru · příprava na ISTQB CTFL 4.0",
+    "testovací scénáře, bug report, druhy testů, Jira, Chrome DevTools · zkouška v plánu 2027"
+   ],
+   [
+    "2026",
+    "MS Office pro kancelář",
+    "Outlook, Word, PowerPoint, Teams a OneDrive"
+   ],
+   [
+    "2026",
+    "Excel v praxi · vlastní projekt RDCUK",
+    "XLOOKUP, kontingenční tabulky, COUNTIFS, SUMIFS, FILTER, grafy"
+   ],
+   [
+    "2026",
+    "IT NeŠkola",
+    "projektová výuka IT s mentorem z praxe · přijata po vstupním testu"
+   ]
+  ],
+  "lang": [
+   "Čeština: rodilá mluvčí",
+   "Angličtina: B2 · domluvím se, rozumím a přečtu i delší text"
+  ],
+  "zaj": [
+   [
+    "Tvoření",
+    "Procreate, loga, hudba s AI, textil, 3D tisk"
+   ],
+   [
+    "Vaření",
+    "zdravé recepty, Niky’s Kitchen"
+   ],
+   [
+    "Sport",
+    "běh, badminton, bouldering, turistika"
+   ],
+   [
+    "Další",
+    "psychologie, výstavy, pokojovky"
+   ]
+  ]
+ },
+ "eshop": {
+  "sk": [
+   [
+    "Zákaznická péče",
+    "e-mail a telefon · reklamace a vratky · stížnosti s klidnou hlavou · fakturace v interním systému"
+   ],
+   [
+    "E-shop",
+    "Shoptet, Shopify · zakládání produktů a variant · popisky, ceny a marže · vlastní grafika a fotky"
+   ],
+   [
+    "Kancelář",
+    "Excel (XLOOKUP, kontingenční tabulky) · Google Sheets a Forms · Outlook, Word, Teams"
+   ],
+   [
+    "Další",
+    "Make (automatizace) · Jira · Figma, Framer · základy HTML a CSS"
+   ]
+  ],
+  "wk": [
+   [
+    "2015 – 2017",
+    "Prodejce a poradce · New Yorker, Dům porcelánu, Květiny Novák",
+    "Poradenství při výběru, obsluha pokladny a chod prodejny."
+   ],
+   [
+    "2018 – 2021",
+    "Zákaznická podpora a operátor skladu · GadgetHause (e-shop)",
+    "Komunikace se zákazníky e-mailem a po telefonu, reklamace a vratky, fakturace v interním systému, balení a odesílání zboží."
+   ],
+   [
+    "2021",
+    "Vlastní e-shop na Shoptetu · rostliny a doplňky",
+    "Spuštění a vedení e-shopu: sortiment, popisky, marže a ceny, vlastní grafika z Procreate na textil a hrnky."
+   ],
+   [
+    "Současně",
+    "Prodej a péče o zákazníky · maloobchod",
+    "Každodenní práce se zákazníky a jejich dotazy, pokladna a práce v týmu na směny."
+   ]
+  ],
+  "ed": [
+   [
+    "2011 – 2015",
+    "Maturita · SŠUP Vysočina",
+    "Restaurátor kamene: chemie, technologie, dějiny umění, průzkum a práce podle postupu."
+   ],
+   [
+    "2025",
+    "Czechitas · UX workshop",
+    "testování použitelnosti s uživateli"
+   ],
+   [
+    "2025",
+    "Hero program · Ondřej Dušek",
+    "intenzivní škola UX/UI designu a digitálních produktů"
+   ],
+   [
+    "2025",
+    "Skillmea",
+    "UX/UI design (certifikát) · Webrebel 1: HTML, CSS a JavaScript · Microsoft Excel 365 · UX Storytelling"
+   ],
+   [
+    "",
+    "Kurz Procreate",
+    "digitální kresba a ilustrace na iPadu"
+   ],
+   [
+    "2026",
+    "Testování softwaru · příprava na ISTQB CTFL 4.0",
+    "testovací scénáře, bug report, druhy testů, Jira, Chrome DevTools · zkouška v plánu 2027"
+   ],
+   [
+    "2026",
+    "Vibecoding Akademie",
+    "webová aplikace od začátku do konce s AI: Lovable, Claude Code, VS Code, příkazy v terminálu, Git a GitHub"
+   ],
+   [
+    "2026",
+    "MS Office pro kancelář",
+    "Outlook, Word, PowerPoint, Teams a OneDrive"
+   ],
+   [
+    "2026",
+    "Excel v praxi · vlastní projekt RDCUK",
+    "XLOOKUP, kontingenční tabulky, COUNTIFS, SUMIFS, FILTER, grafy"
+   ],
+   [
+    "2026",
+    "Shopify a e-commerce · samostudium",
+    "zakládání produktů, varianty, popisky, nastavení obchodu"
+   ],
+   [
+    "2026",
+    "IT NeŠkola",
+    "projektová výuka IT s mentorem z praxe · přijata po vstupním testu"
+   ]
+  ],
+  "lang": [
+   "Čeština: rodilá mluvčí",
+   "Angličtina: B1 · domluvím se, rozumím a přečtu běžný text"
+  ],
+  "zaj": [
+   [
+    "Tvoření",
+    "Procreate, loga, hudba s AI, textil, 3D tisk"
+   ],
+   [
+    "Vaření",
+    "zdravé recepty, Niky’s Kitchen"
+   ],
+   [
+    "Sport",
+    "běh, badminton, bouldering, turistika"
+   ],
+   [
+    "Další",
+    "psychologie, výstavy, pokojovky"
+   ]
+  ]
+ },
+ "tester": {
+  "sk": [
+   [
+    "Testování",
+    "testovací scénáře a případy · hlášení chyb (bug report) · funkční, regresní a smoke testy · testování použitelnosti s uživateli"
+   ],
+   [
+    "Nástroje",
+    "Jira · Chrome DevTools · GitHub, VS Code, Cursor · Excel a Google Sheets"
+   ],
+   [
+    "Web",
+    "HTML a CSS · základy JavaScriptu · Shoptet, Shopify, CMS · Figma, Framer"
+   ],
+   [
+    "Silné stránky",
+    "pečlivost a trpělivost · pohled zákazníka · srozumitelné psaní · spolupráce v týmu"
+   ]
+  ],
+  "wk": [
+   [
+    "2015 – 2017",
+    "Prodejce a poradce · New Yorker, Dům porcelánu, Květiny Novák",
+    "Poradenství při výběru, obsluha pokladny a chod prodejny."
+   ],
+   [
+    "2018 – 2021",
+    "Zákaznická podpora a operátor skladu · GadgetHause (e-shop)",
+    "Komunikace se zákazníky e-mailem a po telefonu, reklamace a vratky, fakturace v interním systému, balení a odesílání zboží."
+   ],
+   [
+    "2021",
+    "Vlastní e-shop na Shoptetu · rostliny a doplňky",
+    "Spuštění a vedení e-shopu: sortiment, popisky, marže a ceny, vlastní grafika z Procreate na textil a hrnky."
+   ],
+   [
+    "Současně",
+    "Prodej a péče o zákazníky · maloobchod",
+    "Každodenní práce se zákazníky a jejich dotazy, pokladna a práce v týmu na směny."
+   ]
+  ],
+  "ed": [
+   [
+    "2011 – 2015",
+    "Maturita · SŠUP Vysočina",
+    "Restaurátor kamene: chemie, technologie, dějiny umění, průzkum a práce podle postupu."
+   ],
+   [
+    "2025",
+    "Czechitas · UX workshop",
+    "testování použitelnosti s uživateli"
+   ],
+   [
+    "2025",
+    "Hero program · Ondřej Dušek",
+    "intenzivní škola UX/UI designu a digitálních produktů"
+   ],
+   [
+    "2025",
+    "Skillmea",
+    "UX/UI design (certifikát) · Webrebel 1: HTML, CSS a JavaScript · Microsoft Excel 365 · UX Storytelling"
+   ],
+   [
+    "",
+    "Kurz Procreate",
+    "digitální kresba a ilustrace na iPadu"
+   ],
+   [
+    "2026",
+    "Shopify a e-commerce · samostudium",
+    "zakládání produktů, varianty, popisky, nastavení obchodu"
+   ],
+   [
+    "2026",
+    "MS Office pro kancelář",
+    "Outlook, Word, PowerPoint, Teams a OneDrive"
+   ],
+   [
+    "2026",
+    "Excel v praxi · vlastní projekt RDCUK",
+    "XLOOKUP, kontingenční tabulky, COUNTIFS, SUMIFS, FILTER, grafy"
+   ],
+   [
+    "2026",
+    "Vibecoding Akademie",
+    "webová aplikace od začátku do konce s AI: Lovable, Claude Code, VS Code, příkazy v terminálu, Git a GitHub"
+   ],
+   [
+    "2026",
+    "Testování softwaru · příprava na ISTQB CTFL 4.0",
+    "testovací scénáře, bug report, druhy testů, Jira, Chrome DevTools · zkouška v plánu 2027"
+   ],
+   [
+    "2026",
+    "IT NeŠkola",
+    "projektová výuka IT s mentorem z praxe · přijata po vstupním testu"
+   ]
+  ],
+  "lang": [
+   "Čeština: rodilá mluvčí",
+   "Angličtina: B1 · domluvím se, rozumím a přečtu běžný text"
+  ],
+  "zaj": [
+   [
+    "Tvoření",
+    "Procreate, loga, hudba s AI, textil, 3D tisk"
+   ],
+   [
+    "Vaření",
+    "zdravé recepty, Niky’s Kitchen"
+   ],
+   [
+    "Sport",
+    "běh, badminton, bouldering, turistika"
+   ],
+   [
+    "Další",
+    "psychologie, výstavy, pokojovky"
+   ]
+  ]
+ }
+}

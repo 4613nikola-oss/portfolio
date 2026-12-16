@@ -10,7 +10,7 @@ TOOLS={'kanc':['Excel','Google Sheets','Word','Outlook','PowerPoint','Teams','On
 'banka':['Excel','Google Sheets','Word','Outlook','PowerPoint','Teams','OneDrive','Notion','Make','Jira','Figma'],
 'eshop':['Shopify','Shoptet','Google Sheets','Excel','Make','Calendly','TidyCal','Outlook','Teams','Notion','Figma','Framer','Procreate'],
 'tester':['Jira','Chrome DevTools','GitHub','Git','VS Code','Cursor','HTML','CSS','JavaScript','Excel','Google Sheets','Figma','Framer','Claude']}
-LANG=['Čeština: rodilá mluvčí','Angličtina: B1 · domluvím se, rozumím a přečtu běžný text']
+LANG=['Čeština: rodilá mluvčí','Angličtina: B1/B2 · domluvím se, rozumím a přečtu i delší text']
 fonts=''
 for w in ['400','600','700','800']:
   fonts+="@font-face{font-family:M;font-weight:%s;src:url(manrope-latin-ext-%s-normal.woff2)}@font-face{font-family:M;font-weight:%s;src:url(manrope-latin-%s-normal.woff2)}"%(w,w,w,w)
